@@ -1,0 +1,2370 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Berkan Güldaş — Reçete Rehberi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+    <div class="hero">
+        <p class="hero-eyebrow">The art of Berkan Güldaş</p>
+        <h1>Reçete Rehberi</h1>
+        <p>Tüm içecek tariflerine kategoriye göre göz atın. Bir kategoriye tıklayarak açın, içindeki içeceğe tıklayarak tarifi ve servis notlarını görüntüleyin.</p>
+        <div class="toolbar">
+            <div class="search-box">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:#dfe6e0"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" id="searchInput" placeholder="İçecek ara... (örn. milkshake, latte, matcha)" autofocus>
+            </div>
+            <button class="toolbar-btn" id="expandAllBtn" type="button">Tümünü Aç</button>
+            <button class="toolbar-btn" id="collapseAllBtn" type="button">Tümünü Kapat</button>
+        </div>
+    </div>
+
+    <div class="categories" id="categoriesWrap">
+<details class="category">
+            <summary class="category-summary">
+                <span class="cat-icon">☕</span>
+                <span class="cat-title">Sıcak Espresso İçecekleri</span>
+                <span class="cat-count">29</span>
+                <span class="chevron cat-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="category-body">
+                <div class="drink-grid">
+                    <details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Americano</span>
+                        <span class="drink-preview">Yumuşak: 1 shot Sert: 2 shot</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">Yumuşak: 1 shot<br/>Sert: 2 shot</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body"><br/>Double Shot</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">Yumuşak: 2 shot<br/>Sert: 30sn manuel</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Müşteriye tercih sor</li><li>Bardağa su</li><li>Espresso ekle</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Her zaman önce su sonra espresso</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Cortado</span>
+                        <span class="drink-preview">2 shot</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">2 shot</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Double espresso + 65 ML süt krema</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">135ml cam bardak</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Latte</span>
+                        <span class="drink-preview">1 shot 200 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 shot
+                        200 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot 300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Krema Haline Getirilmiş Sıcak Süt Belirlenen Kahve Oranı Üzerine Dökülür.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Krema kıvamında süt</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Cappuccino</span>
+                        <span class="drink-preview">1 shot 200 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 shot 200 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot 300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Espresso Üzerine Süt Köpüğü Eklenir Ardından Krema Haline Getirilmiş Süt Eklenir.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Köpük kıvamında süt</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Flat White</span>
+                        <span class="drink-preview">2 shot 200 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">2 shot <br/> 200 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">2 shot <br/> 300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">30sn manuel <br/> 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Espresso + latte&#x27;ye göre daha ince krema</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">İnce krema kıvamı</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Affogato</span>
+                        <span class="drink-preview">Tercih edilen bardağa 1 Top Sade Dondurma ve Double shot Esp…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">Tercih edilen bardağa 1 Top Sade Dondurma ve Double shot Espresso</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">1 top sade dondurma Üzerine Double Shoot Espresso Eklenir.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Kaşık ile servis edilir.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Mocha</span>
+                        <span class="drink-preview">1 shot 200 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 shot 
+                        <br/>
+                        200 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot 
+                        <br/>
+                        300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot 
+                        <br/> 
+                    400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Da Vinci çikolata sosu</li><li>espresso</li><li>karıştır. ardından krema edilmiş sıcak sütü ekle</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Da vinci Çikolata sosundan 20 PUMP Koyulacak Üstüne espresso döküp kaşık yardımı ile karıştırılacak ardından krema haline getirilmiş sıcak süt dökülüp servis edilecek.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">White Mocha</span>
+                        <span class="drink-preview">1 shot 200 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 shot 
+                        <br/>
+                        200 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot 
+                        <br/>
+                        300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot 
+                        <br/>
+                        400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Da Vinci beyaz çikolata sosu</li><li>espresso</li><li>karıştır. ardından krema edilmiş sıcak sütü ekle</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Da vinci Beyaz Çikolata sosundan 20 PUMP Koyulacak Üstüne espresso döküp kaşık yardımı ile karıştırılacak ardından krema haline getirilmiş sıcak süt dökülüp servis edilecek.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Caramel Latte</span>
+                        <span class="drink-preview">1 shot 200 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 shot 
+                        <br/>
+                        200 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double 
+                        shot 
+                        <br/>
+                        300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot
+                        <br/>
+                        400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Da Vinci Karamel sosu</li><li>espresso</li><li>karıştır. ardından krema edilmiş sıcak sütü ekle</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Da vinci Karamel sosundan 20 PUMP Koyulacak Üstüne espresso döküp kaşık yardımı ile karıştırılacak ardından krema haline getirilmiş sıcak süt dökülüp servis edilecek.Macchiatto aynı</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Almond Mocha</span>
+                        <span class="drink-preview">1 shot 200 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 shot<br/> 200 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot
+                        <br/> 300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot<br/> 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>10 Pump Davinci badem şurubu + 15 Pump Davinci çikolata sosu</li><li>espresso</li><li>karıştır. Ardından krema edilmiş sıcak sütü ekle</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Badem Şurubu + Çikolata Sosu <br/> İki Sosun İyice Karıştığından Emin Ol.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">White Almond</span>
+                        <span class="drink-preview">1 shot 200 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 shot<br/> 200 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/> 300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot<br/> 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>10 Pump Davinci badem şurubu + 15 Pump beyaz çikolata sosu</li><li>espresso</li><li>karıştır.Ardından krema edilmiş sıcak sütü ekle</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Badem Şurubu + Beyaz Çikolata Sosu <br/>İki Sosun İyice Karıştığından Emin Ol.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Cookies Caramel</span>
+                        <span class="drink-preview">1 shot 200 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 shot<br/>200 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot<br/>400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>10 Pump Davinci Cookie Şurubu + 15 Pump Davinci Karamel Sosu</li><li>espresso</li><li>karıştır.Ardından Krema Edilmiş Sıcak Süt Ekle</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Cookie Şurubu + Karamel Şurubu <br/> İki Sosun İyice Karıştığından Emin Ol.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Chai Tea</span>
+                        <span class="drink-preview">30 ML Şurup</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">30 ML Şurup</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">40 ML Şurup</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">50 ML Şurup</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Chai tea şurubu + krema haline getirilmiş süt</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Şurup ve Krema Haline Getirilmiş Süt İyice Karıştırılır</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Pumpkin Spice Latte</span>
+                        <span class="drink-preview">1 shot 200 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 shot<br/>200 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot <br/> 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>25 Pump Davinci pumpkin spice şurubu + az tarçın</li><li>espresso</li><li>karıştır. Ardından Krema Edilmiş Sıcak Sütü Ekle</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Tarçını Espresso İle Karıştırabilirsin.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Hot Monkey</span>
+                        <span class="drink-preview">1 shot 200 ML Süt 15 ML Muz Şurubu 10 ML Çikolata Sosu 1 GR …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 shot<br/>200 ML Süt<br/>15 ML Muz Şurubu<br/>10 ML Çikolata Sosu<br/>1 GR Toz Karabiber</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot <br/> 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Şurup ve Sosları servis fincanına koyun</li><li>Üzerine espresso çekip hafifçe karıştırın</li><li>Sütünüzü Espresso makinenizin buhar çubuğu yardımı ile istenilen doku ve sıcaklığa gelene kadar ısıtın ve bardağa dökün</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağa karabiber tozu serpip servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Golden Latte</span>
+                        <span class="drink-preview">1 shot 200 ML Süt 20 ML Karamel Şurubu 10 ML Vanilya Şurubu …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 shot<br/>200 ML Süt<br/>20 ML Karamel Şurubu<br/>10 ML Vanilya Şurubu<br/>2 Bar Kaşığı Toz Zerdeçal</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot <br/> 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeyi süt pitcher’ınıza koyun</li><li>Espresso makinenizin buhar çubuğu yardımı ile istenilen doku ve sıcaklığa gelene kadar ısıtın</li><li>Karışımı servis bardağına dökün</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Zerdeçal, Tarçın ve Karabiber tozu Karışımı serpip servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Salted Caramel Pecan Latte</span>
+                        <span class="drink-preview">1 shot 200 ML Süt 15 ML Tuzlu Karamel Sosu 20 ML Pikan Ceviz…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 shot<br/>200 ML Süt<br/>15 ML Tuzlu Karamel Sosu<br/>20 ML Pikan Cevizi Şurubu</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot <br/> 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Surupları ve sosu finacana dökün</li><li>Üzerine espresso çekip hafifçe karışırın</li><li>süt pitcher’ınıza süt koyun ve buhar çubuğu yardımı ile istenilen doku ve sıcaklığa gelene kadar ısıtın</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Isıtılan sütü karışımın üzerine ilave edip servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Nutty Cream Latte</span>
+                        <span class="drink-preview">200 Gram Filtre Kahve 40 GR Dövülmüş Krema 15 ML Kavrulmuş B…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">200 Gram Filtre Kahve<br/>40 GR Dövülmüş Krema<br/>15 ML Kavrulmuş Badem Şurubu<br/>10 ML Fındık Şurubu</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">300 Gram Filtre Kahve<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">400 Gram Filtre Kahve<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Şurupları servis bardağına dökün</li><li>Üzerine filtre kahve ilave edip hafifçe karıştırın</li><li>Karışımın üstüne dövülmüş kremayı hafifçe katmanlama yapacak şekilde ilave edin</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağa Badem ve fındık tozu serpip servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Coco Pecan Latte</span>
+                        <span class="drink-preview">1 Shot 15 ML Pikan Cevizi Şurubu 10 ML Hindistan Cevizi Şuru…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 Shot<br/>15 ML Pikan Cevizi Şurubu<br/>10 ML Hindistan Cevizi Şurubu<br/>200 ML Süt<br/>1 GR Toz Zencefil</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>300 ML Süt<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 Shot<br/>400 ML Süt<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Şurup ve Sosları servis fincanına koyun</li><li>Üzerine espresso çekip hafifçe karıştırın</li><li>Sütünüzü Espresso makinenizin buhar çubuğu yardımı ile istenilen doku ve sıcaklığa gelene kadar ısıtın ve bardağa dökün</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağa zencefil tozu serpip servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Rose Red Tea Latte</span>
+                        <span class="drink-preview">1 Shot 10 ML Gül Şurubu 100 ML Rooibos Çayı 180 ML Süt Gül K…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 Shot<br/>10 ML Gül Şurubu<br/>100 ML Rooibos Çayı<br/>180 ML Süt<br/>Gül Kurusu Tomurcuğu</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>280 ML Süt<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 Shot<br/>380 ML Süt<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Süt Pitcher’ına probiyotikli Toz karışımı dökün ve espresso makinenizin buhar çubuğu yardımı ile ısıtıp kaıştırın</li><li>Kaışımı servis bardağına döküp üzerine gül şurubunu ilave edip hafifçe karışıtırın</li><li>Karışımın üstüne demlenmiş Rooibos çayını katmanlama yapacak şekilde yavaşça ilave edin</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Gül Kurusu tomurcuğu ile süsleyerek servis yapın</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Berry Dream</span>
+                        <span class="drink-preview">1 Shot 10 ML Gül Şurubu 100 ML Rooibos Çayı 180 ML Süt Gül K…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 Shot<br/>10 ML Gül Şurubu<br/>100 ML Rooibos Çayı<br/>180 ML Süt<br/>Gül Kurusu Tomurcuğu</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>280 ML Süt<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 Shot<br/>380 ML Süt<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Süt Pitcher’ına probiyotikli Toz karışımı dökün ve espresso makinenizin buhar çubuğu yardımı ile ısıtıp kaıştırın</li><li>Kaışımı servis bardağına döküp üzerine gül şurubunu ilave edip hafifçe karışıtırın</li><li>Karışımın üstüne demlenmiş Rooibos çayını katmanlama yapacak şekilde yavaşça ilave edin</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Gül Kurusu tomurcuğu ile süsleyerek servis yapın</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Lychee Salted Caramel Latte</span>
+                        <span class="drink-preview">1 Shot 10 ML Liçi Şurubu 15 ML Tuzlu Karamel Sosu 200 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 Shot<br/>10 ML Liçi Şurubu<br/>15 ML Tuzlu Karamel Sosu<br/>200 ML Süt<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>300 ML Süt<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 Shot<br/>400 ML Süt<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Servis bardağına sos ve şurupları koyun</li><li>Üstüne espresso ilave edip hafifçe karıştırın</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Sütünüzü Espresso makinenizin buhar çubuğu yardımı ile istenilen doku ve sıcaklığa gelene kadar ısıtın ve bardağa döküp servis edin.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Burnt Cheesecake Latte</span>
+                        <span class="drink-preview">1 Shot 10 ML Kavrulmuş Badem Şurubu 20 ML Cheesecake Sosu 20…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 Shot<br/>10 ML Kavrulmuş Badem Şurubu<br/>20 ML Cheesecake Sosu<br/>200 ML Süt<br/>Bisküvi Kırıntısı</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>300 ML Süt<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 Shot<br/>400 ML Süt<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Servis bardağına sos ve şurubu  koyun</li><li>Üstüne espresso ilave edip hafifçe karıştırın</li><li>Sütünüzü Espresso makinenizin buhar çubuğu yardımı ile istenilen doku ve sıcaklığa gelene kadar ısıtın ve bardağa dökün</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bisküvi kırıntısı ile süsleyerek servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Whıte Chocolate Orange Latte</span>
+                        <span class="drink-preview">1 Shot 10 ML Acı Portakal Şurubu 20 ML Beyaz Çikolata Sosu 2…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 Shot<br/>10 ML Acı Portakal Şurubu<br/>20 ML Beyaz Çikolata Sosu<br/>200 ML Süt<br/>1 Dilim Portakal</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>300 ML Süt<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 Shot<br/>400 ML Süt<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Servis bardağına sos ve şurubu koyun</li><li>Üstüne espresso ilave edip hafifçe karıştırın</li><li>Sütünüzü Espresso makinenizin buhar çubuğu yardımı ile istenilen doku ve sıcaklığa gelene kadar ısıtın ve bardağa dökün</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Dilim Portakal ile süsleyerek servis edin.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Salted Pumpkin Oleato</span>
+                        <span class="drink-preview">1 Shot 15 ML Tuzlu Karamel Sosu 10 ML Pumpkin Spice Şurubu 1…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 Shot<br/>15 ML Tuzlu Karamel Sosu<br/>10 ML Pumpkin Spice Şurubu<br/>180 ML Süt<br/>10 ML Sızma Zeytinyağı</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>280 ML Süt<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 Shot<br/>380 ML Süt<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Şurup ve Sosları servis fincanına koyun</li><li>Üzerine espresso çekip hafifçe karıştırın</li><li>Sütünüzü espresso makinenizin buhar çubuğu yardımı ile istenilen doku ve sıcaklığa gelene kadar ısıtın</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağa döküp servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Kıng’s Milk</span>
+                        <span class="drink-preview">1 Shot 15 ML Liçi Şurubu 10 ML Muz Şurubu 5 GR Bellagio Çiko…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 Shot<br/>15 ML Liçi Şurubu<br/>10 ML Muz Şurubu<br/>5 GR Bellagio Çikolata Tozu<br/>180 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>280 ML Süt<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 Shot<br/>380 ML Süt<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Şurupları servis bardağına koyun</li><li>Üzerine espresso çekip, çikolata tozunu ekleyin</li><li>Üzerine Latte sütünüzü ekleyin</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bellagio çikolata tozu döküp servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Double Chocolate Sahlep</span>
+                        <span class="drink-preview">1 Shot 20 ML Çikolata Sosu 20 GR Bellagio Çikolata Tozu 3 GR…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 Shot<br/>20 ML Çikolata Sosu<br/>20 GR Bellagio Çikolata Tozu<br/>3 GR Salep Tozu<br/>200 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>300 ML Süt<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 Shot<br/>400 ML Süt<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Pitcher’da süt ve sahlepi koyun üzerine Bellagio çikolata tozu ilave edip ideal ısıya gelene kadar ısıtın</li><li>Karışımı bardağa dökün</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Çikolata dropları ile süsleyerek servis edin.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Blueberry Hot Chocolate</span>
+                        <span class="drink-preview">1 Shot 15 ML Yaban Mersini Şurubu 30 GR Bellagio Çikolata To…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 Shot<br/>15 ML Yaban Mersini Şurubu<br/>30 GR Bellagio Çikolata Tozu<br/>180 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>280 ML Süt<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 Shot<br/>380 ML Süt<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeyi süt pitcher’ına koyup ısıntın</li><li>Karışımı bardağa dökün</li><li>Üzerine Bellagio çikolatası tozu döküp servis edin</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Kürdana Geçirilmiş Yaban Mersini Taneleri İle Süslenebilir.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Butterscotch Cookie Mocha</span>
+                        <span class="drink-preview">1 Shot 15 ML Tereyağlı Karamel Şurubu 5 ML GR Kurabiye Şurub…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">1 Shot<br/>15 ML Tereyağlı Karamel Şurubu<br/>5 ML GR Kurabiye Şurubu<br/>180 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">double shot<br/>280 ML Süt<br/></div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 Shot<br/>380 ML Süt<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeyi süt pitcher’ınıza koyun</li><li>Espresso makinenizin buhar çubuğu yardımı ile istenilen doku ve sıcaklığa gelene kadar ısıtın</li><li>Karışımı servis bardağına dökün</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Üzerine Tüp Krema ve çikolata tozu ilave ederek süsleyip servis edin</div>
+                    </div>
+                    </div>
+                </details>
+                </div>
+            </div>
+        </details>
+<details class="category">
+            <summary class="category-summary">
+                <span class="cat-icon">🧊</span>
+                <span class="cat-title">Soğuk Espresso İçecekleri</span>
+                <span class="cat-count">14</span>
+                <span class="chevron cat-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="category-body">
+                <div class="drink-grid">
+                    <details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Ice Americano</span>
+                        <span class="drink-preview">2 shot</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">2 shot</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">30 Saniye Manuel Çekilir</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Bardak Dolusu buz</li><li>su</li><li>espresso</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Sıralamaya Dikkat Edilmelidir.  Bardağa ağız dolusu buz üstüne su ve ardından espresso ilave edilir.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Ice Latte</span>
+                        <span class="drink-preview">2 shot 300 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">2 shot 300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Bardak dolusu buz</li><li>Soğuk süt</li><li>espresso</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Sıralamaya Dikkat Edilmelidir.  Bardak dolusu buz üstüne Ölçüsü Kadar Soğuk Süt ve ardından espresso ilave edilir.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Ice Flat White</span>
+                        <span class="drink-preview">30sn manuel 300 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">30sn manuel 300 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Bardak dolusu buz</li><li>Soğuk süt</li><li>double espresso</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Sıralamaya Dikkat Edilmelidir. Bardak dolusu buz üstüne Ölçüsü Kadar Soğuk Süt ve ardından double espresso ilave edilir.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Ice Mocha</span>
+                        <span class="drink-preview">2 shot 300 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">2 shot <br/> 300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot <br/> 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Buz</li><li>Ölçüsü Kadar Soğuk Süt</li><li>(espresso + Davinci çikolata sosu karışımı)</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">20 Pump Çikolata Sosu önceden shoot bardağında espresso ile karıştır. Bardakta hazır olan soğuk sütün üzerine ilave et.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Ice White Mocha</span>
+                        <span class="drink-preview">2 shot 300 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">2 shot <br/> 300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot <br/> 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Buz</li><li>Ölçüsü Kadar Soğuk Süt</li><li>(espresso + Davinci Beyaz çikolata sosu karışımı)</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">20 Pump Beyaz Çikolata Sosu önceden shoot bardağında espresso ile karıştır. Bardakta hazır olan soğuk sütün üzerine ilave et.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Ice Karamel Latte</span>
+                        <span class="drink-preview">2 shot 300 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">2 shot <br/> 300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot <br/> 400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Buz</li><li>Ölçüsü Kadar Soğuk Süt</li><li>(espresso + Davinci Karamel sosu karışımı)</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">20 Pump Karamel Sosu önceden shoot bardağında espresso ile karıştır. Bardakta hazır olan soğuk sütün üzerine ilave et.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Ice Almond Mocha</span>
+                        <span class="drink-preview">2 shot 300 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">2 shot<br/> 300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot<br/>400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Buz</li><li>Ölçüsü Kadar Soğuk Süt</li><li>(espresso + Davinci Badem Şurubu + Çikolata Sosu karışımı)</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">10 Pump Badem Şurubu + 15 Pump Çikolata Sosu önceden shoot bardağında espresso ile karıştır. Bardakta hazır olan soğuk sütün üzerine ilave et.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Ice White Almond</span>
+                        <span class="drink-preview">2 shot 300 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">2 shot<br/>300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot<br/>400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Buz</li><li>Ölçüsü Kadar Soğuk Süt</li><li>(espresso + Davinci Badem Şurubu + Beyaz Çikolata Sosu karışımı)</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">10 Pump Badem Şurubu + 15 Pump Beyaz Çikolata Sosu önceden shoot bardağında espresso ile karıştır. Bardakta hazır olan soğuk sütün üzerine ilave et.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Ice Cookies Caramel</span>
+                        <span class="drink-preview">2 shot 300 ML Süt</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">2 shot<br/>300 ML Süt</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">2 shot<br/>400 ML Süt</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Buz</li><li>Ölçüsü Kadar Soğuk Süt</li><li>(espresso + Davinci Cookie Şurubu + Karamel Sosu karışımı)</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">10 Pump Cookie Şurubu + 15 Pump Karamel Sosu önceden shoot bardağında espresso ile karıştır. Bardakta hazır olan soğuk sütün üzerine ilave et.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Cold Brew</span>
+                        <span class="drink-preview">Misafirin İstedeği Ölçüde Servis Edilir</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">Misafirin İstedeği Ölçüde Servis Edilir</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">2LT cam sürahiye 150 gr filtre kahve dökülür üzerine sürahiyenin tamamını dolduracak şekilde arıtmadan su koyulur ve 16 18 saat arası buzdolabında bekletilir. Sonrasında kahve posasından tamamen arıtmak için ince tül bez yardımıyla küçük şişelere doldurulur ve servise sunulur.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Servis Etmeden Önce Buzdolabında Muhafaza Edilmelidir.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Gold Brew Berry Fızz</span>
+                        <span class="drink-preview">Kırmızı Meyveler Şurubu 15 ML Vanilya Şurubu 10 ML Soğuk Dem…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">Kırmızı Meyveler Şurubu 15 ML 
+                        Vanilya Şurubu 10 ML <br/>
+                        Soğuk Demlenmiş Kahve 100 ML <br/>
+                        Soda 50 ML <br/>
+                        Buz 150 GR</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shakera 1/2oz glass GARNİTÜR Portakal Dilimi</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Kahvenize her litre için bir bar  kaşığı olacak şekilde yenilebilir altın tozu koyun Soda hariç tüm malzemeleri shaker’a koyup bol buzla çalkalayın Karışımı servis bardağına döküp üzerini soda ile tamamlayın Portakal dilimi ile süsleyip servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Salted Caramel &amp; Pecan Latte</span>
+                        <span class="drink-preview">Tuzlu Karamel Sosu 15 ML Pikan Cevizi Şurubu 15 ML Filtre Ka…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">Tuzlu Karamel Sosu 15 ML <br/> Pikan Cevizi Şurubu 15 ML <br/>Filtre Kahve Soğuk 100 ML <br/> Süt 50 ML <br/>Buz 150GR</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body"><br/> -</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shaker veya Blender 1/2oz glass Marshmallow ve Ceviz Kırıntısı</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Tüm malzemeleri shaker’a koyup bol buzla çalkalayın Karışımı servis bardağına dökün Ceviz parçacıkları ve  pürmüzlenmiş
+Marshmallow ile süsleyin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Toffe Nut Latte</span>
+                        <span class="drink-preview">Tuzlu Karamel Sosu 20 ML Fındık Şurubu 10 ML Filtre Kahve So…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">Tuzlu Karamel Sosu 20 ML<br/> Fındık Şurubu 10 ML<br/> Filtre Kahve Soğuk 100 ML<br/> Süt 50 ML <br/> Buz 150 G</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shakera 1/2oz glass GARNİTÜR Fındık parçacıkları ve Yıldız Anason</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Tüm malzemeleri bol buzla çalkalayıp bardağa boşaltın Fındık parçacıkları ile süsleyerek servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Chocolate Rose Mocha</span>
+                        <span class="drink-preview">Çikolata Sosu 20 ML Gül Şurubu 10 ML Soğuk Filtre Kahve 100 …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">S</span>
+                            <div class="size-chip-body">Çikolata Sosu 20 ML <br/> Gül Şurubu 10 ML <br/> Soğuk Filtre Kahve 100 ML <br/> Süt 50 ML <br/> 150GR</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shaker/12oz glass Krema, Gül Kurusu</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Tüm malzemeleri bol buzla çalkalayıp bardağa boşaltın Tüp Krema ve gül Kurusu  parçacıkları ile süsleyerek servis edin</div>
+                    </div>
+                    </div>
+                </details>
+                </div>
+            </div>
+        </details>
+<details class="category">
+            <summary class="category-summary">
+                <span class="cat-icon">🥤</span>
+                <span class="cat-title">Milkshake</span>
+                <span class="cat-count">7</span>
+                <span class="chevron cat-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="category-body">
+                <div class="drink-grid">
+                    <details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Vanilyalı Milkshake</span>
+                        <span class="drink-preview">180 ML Süt 3 Tatlı Kaşığı Frappe Tozu 140GR Buz 40 Pump Davi…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">180 ML Süt<br/>3 Tatlı Kaşığı Frappe Tozu<br/>140GR Buz<br/>40 Pump Davinci vanilya şurubu</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">240 ML Süt<br/>4 Tatlı Kaşığı Frappe Tozu<br/>180GR Buz<br/>50 Pump Davinci vanilya şurubu</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>4.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağı Çeşitli Dekor Sos ve Kremşanti İle Süsle</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Çikolatalı Milkshake</span>
+                        <span class="drink-preview">180 ML Süt 3 Tatlı Kaşığı Frappe Tozu 140GR Buz 20 Pump Davi…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">180 ML Süt<br/>3 Tatlı Kaşığı Frappe Tozu<br/>140GR Buz<br/>20 Pump Davinci Çikolata Sosu<br/>1 Kaşık Sıcak Çikolata Tozu</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">240 ML Süt<br/>4 Tatlı Kaşığı Frappe Tozu<br/>180GR Buz<br/>30 Pump çikolata Sosu<br/>1 Kaşık Sıcak Çikolata Tozu</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>4.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağı Çeşitli Dekor Sos ve Kremşanti İle Süsle</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Çilekli Milkshake</span>
+                        <span class="drink-preview">180 ML Süt 3 Tatlı Kaşığı Frappe Tozu 140GR Buz 30 ML Çilek …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">180 ML Süt<br/>3 Tatlı Kaşığı Frappe Tozu<br/>140GR Buz<br/>30 ML Çilek Püresi<br/>10 ML Çilek Şurubu</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">240 ML Süt<br/>4 Tatlı Kaşığı Frappe Tozu<br/>180GR Buz<br/>40 Pump Çilek Püresi<br/>20 ML Çilek Şurubu</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>4.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağı Çeşitli Dekor Sos ve Kremşanti İle Süsle. Meyve Bazlı Milkshakelerde Püre Kullanılabilir</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Muzlu Milkshake</span>
+                        <span class="drink-preview">180 ML Süt 3 Tatlı Kaşığı Frappe Tozu 140GR Buz 20 Pump Muz …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">180 ML Süt<br/>3 Tatlı Kaşığı Frappe Tozu<br/>140GR Buz<br/>20 Pump Muz Şurubu<br/>1/2 Muz</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">240ml süt<br/>4 Tatlı Kaşığı Frappe Tozu<br/>180GR Buz<br/>30 Pump Muz Şurubu<br/>1/2 Muz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>4.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağı Çeşitli Dekor Sos ve Kremşanti İle Süsle. Meyve Bazlı Milkshakelerde Püre Kullanılabilir</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Karamel Milkshake</span>
+                        <span class="drink-preview">180 ML Süt 3 Tatlı Kaşığı Frappe Tozu 140GR Buz 40 Pump Davi…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">180 ML Süt<br/>3 Tatlı Kaşığı Frappe Tozu<br/>140GR Buz<br/>40 Pump Davinci karamel sosu</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">240 ML Süt<br/>4 Tatlı Kaşığı Frappe Tozu<br/>180GR Buz<br/>50 Pump Davinci karamel sosu</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>4.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağı Çeşitli Dekor Sos ve Kremşanti İle Süsle</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Coconut &amp; Turmer Milkshake</span>
+                        <span class="drink-preview">Hindistan Cevizi Şurubu 10 ML Ananas Püresi 15 ML 3 Tatlı Ka…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">Hindistan Cevizi Şurubu 10 ML<br/>Ananas Püresi 15 ML <br/>3 Tatlı Kaşığı Frappe Tozu <br/>Süt 100 ML <br/>Buz 150 GR</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>4.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Garnitürler hariç tüm malzemeleri blender’a ilave edin ve  karıştırın. Karışımı bardağa dökün Ananas Dilimi ve Kurutulmuş Hindistan Cevizi ile süsleyerek servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Strawberry Almond Chia Milkshake</span>
+                        <span class="drink-preview">Çilek Püresi 10 ML Chia Tohumu Jeli 30 ML 3 Tatlı Kaşığı Fra…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">Çilek Püresi 10 ML<br/>Chia Tohumu Jeli 30 ML <br/>3 Tatlı Kaşığı Frappe Tozu <br/>Süt 100 ML <br/>Buz 150 GR</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>4.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Chia  tohumu jelini hazırlamak için 300 ml suya 15 gr chia tohumu ekleyip 10 dakika bekleyin Garnitürler hariç tüm malzemeleri blender’a ilave edin ve  karıştırın.Karışımı bardağa dökün Yarım Çilek,Badem Tozu,Ciya Toğumu Jeli ilesüsleyerek servis edin</div>
+                    </div>
+                    </div>
+                </details>
+                </div>
+            </div>
+        </details>
+<details class="category">
+            <summary class="category-summary">
+                <span class="cat-icon">🍧</span>
+                <span class="cat-title">Frozen</span>
+                <span class="cat-count">6</span>
+                <span class="chevron cat-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="category-body">
+                <div class="drink-grid">
+                    <details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Muz Frozen</span>
+                        <span class="drink-preview">90 ML Su 30 ML Muz Püresi 10 ML Muz Şurubu 200GR Buz</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">90 ML Su<br/>30 ML Muz Püresi<br/>10 ML Muz Şurubu<br/>200GR Buz</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">120 ML Su<br/>40 ML Muz Püresi<br/>20 ML Muz Şurubu<br/>300GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>5.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Hazır Olan Ürünün Üzerine Taze Nane ile Dekor Ekle.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Mango Frozen</span>
+                        <span class="drink-preview">90 ML Su 160 ML Mango Püresi 200GR Buz</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">90 ML Su<br/>160 ML Mango Püresi<br/>200GR Buz</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">120 ML Su<br/>200 ML Mango Püresi<br/>300GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>5.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Hazır Olan Ürünün Üzerine Taze Nane ile Dekor Ekle.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Yeşil Elma Frozen</span>
+                        <span class="drink-preview">90 ML Su 160 ML Yeşil Elma Püresi 200GR Buz</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">90 ML Su<br/>160 ML Yeşil Elma Püresi<br/>200GR Buz</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">120 ML Su<br/>200 ML Yeşil Elma Püresi<br/>300GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>5.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Hazır Olan Ürünün Üzerine Taze Nane ile Dekor Ekle.Çeşitli Meyveler ile Süslenebilir.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Passion Fruit Frozen</span>
+                        <span class="drink-preview">90 ML Su 160 ML Passion Fruit Püresi 200GR Buz</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">90 ML Su<br/>160 ML Passion Fruit Püresi<br/>200GR Buz</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">120 ML Su<br/>200 ML Passion Fruit Püresi<br/>300GR buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>5.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Hazır Olan Ürünün Üzerine Taze Nane ile Dekor Ekle.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Çilek Frozen</span>
+                        <span class="drink-preview">90 ML Su 160 ML Çilek Püresi 200GR Buz</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">90 ML Su<br/>160 ML Çilek Püresi<br/>200GR Buz</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">120 ML Su<br/>200 ML Çilek Püresi<br/>300GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>5.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Hazır Olan Ürünün Üzerine Taze Nane ile Dekor Ekle.Çeşitli Meyveler ile Süslenebilir</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Limon Frozen</span>
+                        <span class="drink-preview">90 ML Su 100 ML Limon Püresi 200GR Buz</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">M</span>
+                            <div class="size-chip-body">90 ML Su<br/>100 ML Limon Püresi<br/>200GR Buz</div>
+                        </div><div class="size-chip">
+                            <span class="size-chip-label">L</span>
+                            <div class="size-chip-body">120 ML Su<br/>120 ML Limon Püresi<br/>300GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>5.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Hazır Olan Ürünün Üzerine Taze Nane ile Dekor Ekle.</div>
+                    </div>
+                    </div>
+                </details>
+                </div>
+            </div>
+        </details>
+<details class="category">
+            <summary class="category-summary">
+                <span class="cat-icon">🍵</span>
+                <span class="cat-title">Japanese Matcha</span>
+                <span class="cat-count">1</span>
+                <span class="chevron cat-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="category-body">
+                <div class="drink-grid">
+                    <details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Ice Matcha Latte</span>
+                        <span class="drink-preview">1 Tatlı Kaşığı Matcha 100 ML 80 Derece Sıcak Su</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler (1 shot = 2.5cl)</span>
+                            <div class="size-chip-body">1 Tatlı Kaşığı Matcha<br/>
+                            100 ML 80 Derece Sıcak Su<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Wisk Takımına Matcha &amp;amp; Su Eklenir İyice Çırpılır</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">M Boy Soğuk Bardağa %80 Süt %80 Buz, Kalan %20 ye  Matcha Eklenir ve Servis Edilir.
+                        Çilekli veya Vanilyalı Seçeneğimiz Vardır Bu Seçeneklerinden Biri İstenirse Bardağın Dibine Aroma Eklenir.</div>
+                    </div>
+                    </div>
+                </details>
+                </div>
+            </div>
+        </details>
+<details class="category">
+            <summary class="category-summary">
+                <span class="cat-icon">🌟</span>
+                <span class="cat-title">Berkan Special</span>
+                <span class="cat-count">20</span>
+                <span class="chevron cat-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="category-body">
+                <div class="drink-grid">
+                    <details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Cool Lime</span>
+                        <span class="drink-preview">210 ML Yeşil Çay 30 ML Menta Cubano şurubu 10 ML Mexican lim…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">210 ML Yeşil Çay<br/>
+                            30 ML Menta Cubano şurubu<br/>
+                            10 ML Mexican lime şurubu<br/>
+                            2 yaprak nane<br/>
+                            Az limon suyu</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Yazılan ürünler shakerın içine atılacak 2 yaprak nane elde patlatılıp içine atılacak çok az limon suyu sıkılacak ve buz ile beraber shakelenecek bardağa dökülecek</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">1 adet ince kesilmiş traş limon bardağın içine atılacak ve servis edilecek</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Pomegranate Hibiscus</span>
+                        <span class="drink-preview">210 ML Hibisküs Çayı 20 ML Menta Cubano 40 ML Nar Şurubu 1 y…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">210 ML Hibisküs Çayı<br/>
+                            20 ML Menta Cubano<br/>
+                            40 ML Nar Şurubu<br/>
+                            
+                            1 yaprak nane</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shakere atılacak buz koyulacak shakelenecek ve bardağa dökülecek</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">bardağa 1 yaprak nane atılacak ve servis edilecek.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Berry Hibiscus</span>
+                        <span class="drink-preview">210 ML Hibisküs Çayı 20 ML Menta Cubano 40 ML Mixed Berry Pü…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">210 ML Hibisküs Çayı<br/>
+                            20 ML Menta Cubano<br/>
+                            40 ML Mixed Berry Püresi<br/>
+                            Az Limon suyu</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shakere atılacak buz koyulacak shakelenecek bardağa dökülüp servis edilecek.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">bardağa 1 yaprak nane atılacak ve servis edilecek.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">GRAPEFRUIT 
+CHIA PEACH TEA</span>
+                        <span class="drink-preview">Pomelo Greyfurt Şurubu 10 ml Şeftali Şurubu 15 m Demlenmiş Y…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">Pomelo Greyfurt Şurubu 10 ml<br/>
+                            Şeftali Şurubu 15 m<br/>
+                            Demlenmiş Yaseminli Yeşil Çay 120 ML  <br/>
+                            
+Buz 180g</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shaker/12oz Bardak
+GARNİTÜR Chia toğumu jeli/ Pürmüzlenmiş
+Greyfurt dilimi</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Chia tohumu jelini hazırlamak için 300 ml suya
+15 g chia tohumu ekleyip 10 dakika bekleyin.
+• Garnitürler hariç tüm malzemeyi shaker’ınızın
+içine koyup bol buzla çalkalayın.
+• Karışımı servis bardağına dökün.
+• Chia toğumu jeli ve pürmüzlenmiş greyfurt
+dilimi ile süslerek servis edin.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">BERRY 
+BLOSSOM ICED 
+TEA</span>
+                        <span class="drink-preview">Kırmızı Meyveler Püresi 15ml Gül Şurubu 5 ml Intense Kiraz A…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">Kırmızı Meyveler Püresi 15ml<br/>
+Gül Şurubu 5 ml<br/>
+Intense Kiraz Ağacı Şurubu 5 ml<br/>
+                            Soda 50 ML <br/>                        
+Buz 180g</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shaker/12oz Bardak
+GARNİTÜR Kırmızı meyveler/ Gül Kurusu 
+tomurcuğu</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Çay ve şurupları shaker’ınıza ekleyerek bol buz ile çalkalayın • Karışımı servis bardağına dökün • Kırmızı meyveler, Gül Kurusu tomurcuğu • ile süsleyin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">SUPER 
+BERRIES MINT FRU-TEA</span>
+                        <span class="drink-preview">Kırmızı Meyveler Şurubu 10 ML Küba Nanesi Şurubu 10 ML Limon…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">Kırmızı Meyveler Şurubu 10 ML <br/>
+Küba Nanesi Şurubu 10 ML <br/>
+Limonata 50 ML <br/>
+Demlenmiş Siyah Çay 100 ML</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shaker/12oz Bardak
+GARNİTÜR Çilek Dilimleri ve Nane Filizi 
+tomurcuğu</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Limonata ve  Şurupları bardağına ekleyin
+Karışımın üstüne siyah çay ekleyin
+Çilek dilimleri ve Nane filizi ile süsleyerek servis edin.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">GALAXY TEA</span>
+                        <span class="drink-preview">Çilek Şurubu 10 ML Liçi Şurubu 10 Ml Mavi kelebek çayı (1/10…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">Çilek Şurubu 10 ML<br/> 
+                            Liçi Şurubu 10 Ml<br/>
+                            Mavi kelebek çayı (1/10 demlenmiş) 60 ML<br/>         
+                            Soda ya da Tonik 60 ML <br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shaker/12oz Bardak
+GARNITÜR    Bubble Tea pearls(Liçi &amp;amp; Çarkıfelek meyve karışımı)</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bütün malzemeleri servis bardağına ekleyin
+Soda yada  Tonik ekleyin ve b uba tea  çeşitleri ile süsleyin (Passion fruit &amp; lychee)</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">TROPICAL BLISS ICED TEA</span>
+                        <span class="drink-preview">Ananas Püresi 10 ML Muz Şurubu 10 ML Limonata 50 ML Demlenmi…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">Ananas Püresi 10 ML <br/>
+Muz Şurubu 10 ML <br/>
+Limonata 50 ML <br/>
+Demlenmiş Hibiscus Çay 100 ML</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shaker/12oz Bardak
+GARNİTÜR Ananas Dilimleri</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Limonata ve  Şurupları shaker’a koyup bol buzla çalkalayın <br/>
+                        Karışımın üstüne hibiiskus çayını ekleyin Ananas dilimi ile süsleyerek servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Purple Lemonade</span>
+                        <span class="drink-preview">Pomelo Greyfurt Şurubu 10 ML Liçi Şurubu 15 ML Limonata 100 …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">Pomelo Greyfurt Şurubu 10 ML<br/>Liçi Şurubu 15 ML <br/>Limonata 100 ML<br/> Mavi Kelebek Çayı (Gümüş Tozlu) 50ML<br/>Buz 150 GR</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shaker / 12oz glass Pürmüzlenmiş Greyfurt</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Mavi Kelebek çayı hariç tüm malzemeleri bol buzla çalkalayıp bardağa boşaltın Karışımın üstüne Mavi kelebek çayını yavaşça katmanlama yapacak şekilde dökün</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Milky Lemonade</span>
+                        <span class="drink-preview">Tereyağlı Karamel Sosu 15 ML Çarkıfelek Püresi 15 ML Limonat…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">Tereyağlı Karamel Sosu 15 ML<br/>Çarkıfelek Püresi 15 ML <br/>Limonata 100 ML<br/> Süt 50ML<br/>Buz 150 GR</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shaker/12oz glass GARNİTÜR Limon Dilimi / Limon  aromalı Bubble Tea</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Tüm malzemeleri bol buzla çalkalayıp bardağa boşaltın Halka kesilmiş limon Limon aromalı Bubble Tea ile süsleyerek servis edin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Snickers Life</span>
+                        <span class="drink-preview">1 Adet Snickers Çikolata 2 Pump Karamel 1 Pump Vanilya Süt 1…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">1 Adet Snickers Çikolata<br/>2 Pump Karamel <br/>1 Pump Vanilya<br/> Süt 180ML<br/>Buz 150 GR</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Tüm malzemeleri blendere koy</li><li>4.seviyede çek</li><li>servis et</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağı Çeşitli Dekor Sos ve Kremşanti İle Süsle</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Apple Mint</span>
+                        <span class="drink-preview">20 ML Menta Cubano Şurubu 30 ML Yeşil Elmaü Presi 10 ML limo…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">20 ML Menta Cubano Şurubu<br/>30 ML Yeşil Elmaü Presi<br/>10 ML limon suyu <br/>210 ML Su<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Buzla shake et ve servis et</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağı Çeşitli Nane İle Süsle</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Strawcoco</span>
+                        <span class="drink-preview">30 ML Strawberry Şurubu 20 ML Coconut Şurubu 10 ML Mango Pür…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">30 ML Strawberry Şurubu<br/>20 ML Coconut Şurubu<br/>10 ML Mango Püresi<br/>210 ML Su<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Buzla shake et ve servis et</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağı İçeriğe Özel Dekorlar ile Süsle.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Mango Passion Refresher</span>
+                        <span class="drink-preview">40 ML Mango Püresi 20 ML Passion (Çarkıfelek) Şurubu 20 ML L…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">40 ML Mango Püresi<br/>
+                            20 ML Passion (Çarkıfelek) Şurubu<br/>
+                            20 ML Limon Suyu<br/>
+                            250 ML Soğuk Su<br/>
+                            150 GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Blender’a buz, mango püresi, çarkıfelek şurubu ve limon suyunu ekle. Üzerine soğuk suyu dök. 20–30 saniye pürüzsüz olana kadar karıştır.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Mango Dilimi ya da Nane ile Süsle.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Şeftalili Ice Tea</span>
+                        <span class="drink-preview">300 ML Demli Siyah Çay (Soğutulmuş) 30 ML Şeftali Şurubu 150…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">300 ML Demli Siyah Çay (Soğutulmuş)<br/>
+                            30 ML Şeftali Şurubu<br/>
+                            150 GR buz<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Bardağa buzları koy.Üzerine şeftali şurubunu ekle. Soğutulmuş demli çayı yavaşça dök.
+
+Karıştır ve servis et.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Taze Şeftali Dilimleriyle Sunumu Zenginleştirebilirsin.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Karpuz Fesleğen Cooler</span>
+                        <span class="drink-preview">60 ML Karpuz Püresi 15 ML Limon Suyu 15 ML Şeker Şurubu 250 …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">60 ML Karpuz Püresi<br/>
+                            15 ML Limon Suyu<br/>
+                            15 ML Şeker Şurubu<br/>
+                            250 ML Soğuk Su<br/>
+                            150 GR Buz<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Blender’a karpuz püresi, limon suyu ve şeker şurubunu ekle.Soğuk suyu ilave et.Buzu ekleyip 15–20 saniye pürüzsüz olana kadar karıştır. Uzun bir bardağa dökerek servis et.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Nane Ekleyerek Aromayı Tazeleyebilirsin.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Hindistan Cevizi Limon Freeze</span>
+                        <span class="drink-preview">40 ML Hindistan Cevizi Şurubu 30 ML Limon Suyu 200 ML Soğuk …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">40 ML Hindistan Cevizi Şurubu<br/>
+                            30 ML Limon Suyu<br/>
+                            200 ML Soğuk Su<br/>
+                            180 GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Blender’a limon suyu ve Hindistan cevizi şurubunu ekle.Soğuk suyu ilave et. Buzu ekleyip 20–25 saniye pürüzsüz olana kadar karıştır. Soğuk bir bardağa dökerek servis et.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Üstüne Rendelenmiş Hindistan Cevizi Serpebilirsin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Portakal Fesleğen Refresher</span>
+                        <span class="drink-preview">60 ML Taze Portakal Suyu 20 ML Limon Suyu 15 ML Şeker Şurubu…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">60 ML Taze Portakal Suyu <br/>
+                            20 ML Limon Suyu<br/>
+                            15 ML Şeker Şurubu <br/>  
+                            250 ML Soğuk Su<br/>
+                            150 GR Buz<br/>
+                            2 Yaprak Fesleğen</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Fesleğen yapraklarını bardağın dibinde hafifçe bastırarak aromasını çıkar (ezmeden).Portakal suyu, limon suyu ve şeker şurubunu ekle.Soğuk suyu ilave et ve karıştır.Buzu ekleyip tekrar hafifçe karıştırarak servis et.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Tropikal &amp; narenciye bazlı imza içecek</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Böğürtlen Limonata</span>
+                        <span class="drink-preview">40 ML Böğürtlen Püresi 30 ML Limon Suyu 20 ML Şeker Şurubu 2…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">40 ML Böğürtlen Püresi <br/>
+                            30 ML Limon Suyu<br/>
+                            20 ML Şeker Şurubu<br/>  
+                            250 ML Su<br/>
+                            150 GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Blender’a böğürtlen püresi, limon suyu ve şeker şurubunu ekle.Suyu ilave et.Buzu ekleyip 20–25 saniye pürüzsüz olana kadar karıştır.Soğuk bir bardağa dökerek servis et.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Doğal meyve püresi ile hazırlanır. Şeker oranı isteğe göre ayarlanabilir.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Ananas Hindistan Cevizi Cooler</span>
+                        <span class="drink-preview">50 ML Ananas Püresi 20 ML Hindistan Cevizi Şurubu 20 ML Limo…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">50 ML Ananas Püresi <br/>
+                            20 ML Hindistan Cevizi Şurubu <br/>
+                            20 ML Limon Suyu<br/>  
+                            250 ML Soğuk Su<br/>
+                            150 GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Blender’a ananas püresi, Hindistan cevizi şurubu ve limon suyunu ekle.Soğuk suyu ilave et.Buzu ekleyip 20–25 saniye pürüzsüz kıvam alana kadar karıştır.Soğuk bir bardağa dökerek servis et.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağın kenarına ince bir limon veya portakal dilimi ekleyerek görselliği artır</div>
+                    </div>
+                    </div>
+                </details>
+                </div>
+            </div>
+        </details>
+<details class="category">
+            <summary class="category-summary">
+                <span class="cat-icon">🧋</span>
+                <span class="cat-title">Bubble Tea</span>
+                <span class="cat-count">4</span>
+                <span class="chevron cat-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="category-body">
+                <div class="drink-grid">
+                    <details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Bluerange Bubble Tea</span>
+                        <span class="drink-preview">Shakerin %75&#x27;i buz 40ml Teajoy Bluerange 200ml su 5ml taze l…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">Shakerin %75'i buz<br/>
+                            40ml Teajoy Bluerange<br/>
+                            200ml su<br/>
+                            5ml taze limon suyu<br/>
+                            35gr Bobajoy frambuaz bubble</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Bubble topları harici geri kalanlar shakere eklenecek buz ile shakelenecek. Bardağın içine 35 gr bubble topları koyulacak ve shakelenen içecek bardağa ilave edilecek</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bubble Tea pipeti ile servis edilir.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Dragonia Bubble Tea</span>
+                        <span class="drink-preview">Shakerin %75&#x27;i buz 40ml Teajoy Dragonia 200ml su 5ml taze li…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">Shakerin %75'i buz<br/>
+                            40ml Teajoy Dragonia<br/>
+                            200ml su<br/>
+                            5ml taze limon suyu<br/>
+                            35gr Bobajoy bluetropical bubble</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Bubble topları harici geri kalanlar shakere eklenecek buz ile shakelenecek. Bardağın içine 35 gr bubble topları koyulacak ve shakelenen içecek bardağa ilave edilecek</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bluetropical bubble</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Hype&amp;Joy Bubble Tea</span>
+                        <span class="drink-preview">Shakerin %75&#x27;i buz 40ml Teajoy Hype&amp;amp;Joy 200ml su 5ml lim…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">Shakerin %75'i buz<br/>
+                            40ml Teajoy Hype&amp;Joy<br/>
+                            200ml su<br/>
+                            5ml limon suyu<br/>
+                            35gr blueberry bubble</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Bubble topları harici geri kalanlar shakere eklenecek buz ile shakelenecek. Bardağın içine 35 gr bubble topları koyulacak ve shakelenen içecek bardağa ilave edilecek</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Blueberry bubble</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Queen Style Bubble Tea</span>
+                        <span class="drink-preview">Shakerin %75&#x27;i buz 40ml Teajoy Queen Style 200ml su 5ml taze…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">Shakerin %75'i buz<br/>
+                            40ml Teajoy Queen Style<br/>
+                            200ml su<br/>
+                            5ml taze limon suyu<br/>
+                            35gr Bobajoy çarkıfelek</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Bubble topları harici geri kalanlar shakere eklenecek buz ile shakelenecek. Bardağın içine 35 gr bubble topları koyulacak ve shakelenen içecek bardağa ilave edilecek</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Çarkıfelek bubble</div>
+                    </div>
+                    </div>
+                </details>
+                </div>
+            </div>
+        </details>
+<details class="category">
+            <summary class="category-summary">
+                <span class="cat-icon">🥗</span>
+                <span class="cat-title">Healthy&amp;Clean Drinks</span>
+                <span class="cat-count">6</span>
+                <span class="chevron cat-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="category-body">
+                <div class="drink-grid">
+                    <details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Fit Choco</span>
+                        <span class="drink-preview">Süt 180ML 1.5 Tatlı Kaşığı Yer Fıstığı Ezmesi 1 Adet Donduru…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">Süt 180ML<br/>
+                            1.5 Tatlı Kaşığı Yer Fıstığı Ezmesi<br/>
+                            1 Adet Dondurulmuş Muz<br/>
+                            1.5 Tatlı Kaşığı Ülker Kakao<br/>
+                            1.5 Tatlı Kaşığı Callebaut Çikolatası <br/>
+                            20GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Aldığım Muzları Kesiyorum ve Donduruyorum Dondurduğum Muzlardan 1 Adet Muz Ülker’in Kakao Tozundan 1,5 Tatlı Kaşığı Atılacak Callebaut Kakaosundan 1.5 Tatlı Kaşığı Atılacak.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Blend Edip Servis Ediyoruz.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Vital Boost Juice</span>
+                        <span class="drink-preview">9 Adet Orta Boy Çilek 2 Adet Yeşil Elma 1 Adet Soyulmuş Kivi</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">9 Adet Orta Boy Çilek<br/>
+                            2 Adet Yeşil Elma<br/>
+                            1 Adet Soyulmuş Kivi<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Önce Yeşil elma küçük küçük bölünecek Üzerine çilek bitirilecek Üzerine kiviyi atacaz  En son yine yeşil elma atılacak sonra bardağa atılacak. Katı meyve sıkacağı ile yapılacak</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Orta Boy Soğuk Bardakta Servis Ediyoruz.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Vital Red</span>
+                        <span class="drink-preview">1 Adet Küçük Pancar 1 Adet Kırmızı Elma 1 Adet Salatalık 1 A…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">1 Adet Küçük Pancar<br/>
+                            1 Adet Kırmızı Elma<br/>
+                            1 Adet Salatalık<br/>
+                            1 Adet Elma<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Katı meyve sıkacağı ile yapılacak Malzemeleri Özenle Blendıra At ve İyice Çözündüğünden Emin Ol.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Orta Boy Soğuk Bardakta Servis Ediyoruz.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Green Detoks</span>
+                        <span class="drink-preview">1 Adet Yeşil Elma 100 GR Ispanak (1.5 Avuç Dolusu) 1 Adet Po…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">1 Adet Yeşil Elma<br/>
+                            100 GR Ispanak (1.5 Avuç Dolusu)<br/>
+                            1 Adet Portakal<br/>
+                            20 GR Zencefil (Zencefillerin Kabuğu Soyulacak)<br/>
+                            Yarım Limon</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Katı meyve sıkacağı ile yapılacak Malzemeleri Özenle Blendıra At ve İyice Çözündüğünden Emin Ol.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Orta Boy Soğuk Bardakta Servis Ediyoruz.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Ginger Shot</span>
+                        <span class="drink-preview">100 GR Zencefil(Zencefillerin Kabuğu Soyulacak) 2 Adet Limon…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">100 GR Zencefil(Zencefillerin Kabuğu Soyulacak)<br/>
+                            2 Adet Limon (Limnonların Kabukları Soyulacak)<br/>
+                            1,5 tatlı kaşığı elma suyu konsantresi<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">100 ml su ile seyreltilmesi gerekiyor. Süz ve shot şişesine koy. Katı meyve sıkacağı ile yapılacak.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Shot Bardaklarına Servis Edilecek. Raf Ömrü 3 Gündür.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Pepper Shot</span>
+                        <span class="drink-preview">2 Adet Portakal (kabukları soyulmuş) 1 limon kabukları soyul…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">2 Adet Portakal (kabukları soyulmuş) <br/>
+                            1 limon kabukları soyulmuş<br/>
+                            20 GR zencefil kabukları soyulmuş <br/>
+                            Yarım Çay Kaşığı Acı Toz Biber</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">100 ml su karıştır shotlara şişele. Katı meyve sıkacağı ile yapılacak</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Shot Bardaklarına Servis Edilecek. Raf Ömrü 3 Gündür.</div>
+                    </div>
+                    </div>
+                </details>
+                </div>
+            </div>
+        </details>
+<details class="category">
+            <summary class="category-summary">
+                <span class="cat-icon">🍹</span>
+                <span class="cat-title">Summer Refresher</span>
+                <span class="cat-count">13</span>
+                <span class="chevron cat-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="category-body">
+                <div class="drink-grid">
+                    <details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Böğürtlenli Soda</span>
+                        <span class="drink-preview">40 ML Böğürtlen Püresi 15 ML Limon Suyu 10 ML Şeker Şurubu 3…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">40 ML Böğürtlen Püresi<br/>
+                            15 ML Limon Suyu<br/>
+                            10 ML Şeker Şurubu<br/>
+                            300 ML Sade Soda<br/>
+                            120 GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Bardağa buzları ekle.Böğürtlen püresi, limon suyu ve şeker şurubunu bardağa koyup hafifçe karıştır. Üzerine yavaşça sade sodayı ekle.Nazikçe karıştırarak servis et.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">birkaç taze böğürtlen ve nane yaprağı ile sunumu zenginleştirebilirsin.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Greyfurtlu Soda</span>
+                        <span class="drink-preview">40 ML Greyfurt Suyu 15 ML Şeker Şurubu 300 ML Sade Soda 120 …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">40 ML Greyfurt Suyu <br/>
+                            15 ML Şeker Şurubu <br/>
+                            300 ML Sade Soda <br/>  
+                            120 GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Bardağa buzları ekle. Greyfurt suyu ve şeker şurubunu ilave edip karıştır.Üzerine yavaşça sade sodayı dök.Nazikçe karıştırarak servis et.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">İstersen bir dilim greyfurt ve taze biberiye ile aromayı daha sofistike hale getirebilirsin.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Mango Mojito (Alkolsüz)</span>
+                        <span class="drink-preview">40 ML Mango Püresi 20 ML Limon Suyu 15 ML Şeker Şurubu 8 Yap…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">40 ML Mango Püresi<br/>
+                            20 ML Limon Suyu<br/>
+                            15 ML Şeker Şurubu <br/> 
+                            8 Yaprak Nane<br/> 
+                            250 ML Soda<br/>
+                            150 GR Buz</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Nane yapraklarını bardağın dibinde hafifçe ezerek aromasını çıkar.Mango püresi, limon suyu ve şeker şurubunu ekle.Buzu ilave et.Üzerine soda dökerek nazikçe karıştır.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">(M) şeffaf bardakta servis edilir. Üzerine nane yaprağı veya mango dilimi ile görsel vurgusu yapılabilir.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Coconut Pine Cooler</span>
+                        <span class="drink-preview">60 ML Ananas Suyu 30 ML Hindistan Cevizi Şurubu 20 ML Limon …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">60 ML Ananas Suyu<br/>
+                            30 ML Hindistan Cevizi Şurubu<br/>
+                            20 ML Limon Suyu <br/> 
+                            200 ML Soda<br/> 
+                            120 GR Buz<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">(M) Bardağa buzları ekle.Ananas suyu, Hindistan cevizi şurubu ve limon suyunu ilave et.Üzerine soda dökerek nazikçe karıştır.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Üzerine ananas dilimi veya rendelenmiş Hindistan cevizi ile görsel vurgusu yapılabilir.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Berry Sparkle</span>
+                        <span class="drink-preview">40 ML Böğürtlen Püresi 20 ML Limon Suyu 15 ML Şeker Şurubu 2…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">40 ML Böğürtlen Püresi<br/>
+                            20 ML Limon Suyu<br/>
+                            15 ML Şeker Şurubu <br/> 
+                            250 ML Soda<br/> 
+                            120 GR Buz<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">(M) Bardağa buzları ekle.Böğürtlen püresi, limon suyu ve şeker şurubunu ilave et. Üzerine soda dökerek nazikçe karıştır.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Üzerine taze böğürtlen veya nane yaprağı ile görsel vurgusu yapılabilir.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Strawberry Basil Smash</span>
+                        <span class="drink-preview">50 ML Çilek Püresi 15 ML Limon Suyu 15 ML Şeker Şurubu 250 M…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">50 ML Çilek Püresi<br/>
+                            15 ML Limon Suyu<br/>
+                            15 ML Şeker Şurubu <br/> 
+                            250 ML Soda<br/> 
+                            150 GR Buz<br/>
+                            2 Yaprak Fesleğen</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Fesleğen yapraklarını (M) Bardağın dibinde hafifçe ezerek aromasını çıkar.Çilek püresi, limon suyu ve şeker şurubunu ekle.Buzu ilave et.Üzerine soda dökerek nazikçe karıştır.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Üzerine çilek dilimi ve fesleğen yaprağı ile görsel vurgusu yapılabilir</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Peach Ginger Fizz</span>
+                        <span class="drink-preview">40 ML Şeftali Püresi 10 ML Zencefil Şurubu 20 ML Limon Suyu …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">40 ML Şeftali Püresi<br/>
+                            10 ML Zencefil Şurubu<br/>
+                            20 ML Limon Suyu<br/> 
+                            250 ML Soda<br/> 
+                            120 GR Buz<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">(M) Bardağa buzları ekle.Şeftali püresi, zencefil şurubu ve limon suyunu ekle.Üzerine soda dökerek nazikçe karıştır.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Üzerine şeftali dilimi veya taze nane ile görsel vurgusu yapılabilir</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Citrus Mix Fizz</span>
+                        <span class="drink-preview">40 ML Portakal Suyu 30 ML Greyfurt Suyu 20 ML Limon Suyu 15 …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">40 ML Portakal Suyu<br/>
+                            30 ML Greyfurt Suyu<br/>
+                            20 ML Limon Suyu<br/>
+                            15 ML Şeker Şurubu<br/> 
+                            200 ML Soda<br/> 
+                            120 GR Buz<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">(M) Bardağa buzları ekleyin. Portakal suyu, greyfurt suyu, limon suyu ve şeker şurubunu ilave edin.Üzerine soda döküp nazikçe karıştırın</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Servis sırasında bardağın kenarına ince bir greyfurt dilimi ve portakal kabuğu kıvrımı ekleyin.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Blue Lagoon (Alkolsüz)</span>
+                        <span class="drink-preview">20 ML Mavi Portakal Şurubu 30 ML Limon Suyu 20 ML Şeker Şuru…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">20 ML Mavi Portakal Şurubu<br/>
+                            30 ML Limon Suyu<br/>
+                            20 ML Şeker Şurubu<br/>
+                            250 ML Soda<br/>  
+                            150 GR Buz<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">(M) Bardağa buzları ekleyin.Mavi portakal şurubu, limon suyu ve şeker şurubunu ilave edin.Üzerine soda dökerek nazikçe karıştırın.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Üstüne birkaç buz küpü ve limon kabuğu spirali ekleyerek görsel olarak “okyanus mavisi” etkisi yaratabilirsiniz.</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Watermelon Mint Fizz</span>
+                        <span class="drink-preview">60 ML Karpuz Püresi 20 ML Limon Suyu 15 ML Şeker Şurubu 250 …</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">60 ML Karpuz Püresi<br/>
+                            20 ML Limon Suyu<br/>
+                            15 ML Şeker Şurubu<br/>
+                            250 ML Soda<br/>  
+                            150 GR Buz<br/>
+                            6 Yaprak Nane</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Nane yapraklarını (M) Bardağın dibinde hafifçe ezerek aromasını çıkarın.Karpuz püresi, limon suyu ve şeker şurubunu ekleyin.Buzu ilave edin.Üzerine soda döküp nazikçe karıştırın.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Servis sırasında bardağın üstüne nane dalı ekleyin</div>
+                    </div>
+                    </div>
+                </details>
+<details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Passion Storm</span>
+                        <span class="drink-preview">40 ML Passion Şurubu 30 ML Portakal Suyu 20 ML Limon Suyu 20…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">40 ML Passion Şurubu<br/>
+                            30 ML Portakal Suyu<br/>
+                            20 ML Limon Suyu<br/>
+                            200 ML Soda<br/>  
+                            120 GR Buz<br/></div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">(M) Bardağa buzları ekleyin.Passion şurubu, portakal suyu ve limon suyunu ilave edin.Üzerine soda dökerek nazikçe karıştırın.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Servis sırasında bardağın kenarına ince bir portakal dilimi ve çarkıfelek tohumu serpiştirerek tropikal bir görsellik oluşturun.</div>
+                    </div>
+                    </div>
+                </details>
+                <details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Mulberry Sour</span>
+                        <span class="drink-preview">50 ML SS 50 ML Karadut Özü 25 ML Limon Suyu 10 ML B…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">50 ML SS<br/>
+                            50 ML Karadut Özü<br/>
+                            25 ML Limon Suyu<br/>
+                            10 ML Böğürtlen Püresi<br/>
+                            100 ML Sade Soda</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><p class="recipe-text">Shaker'in içine 50 ML SS, 50 ML Karadut, 25 ML Limon Suyu, 10 ML Böğürtlen ekle buz koy ve çalkala. Bardağa doldurduktan sonra kalan kısma sodayı ekle.</p></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Bardağa süs için 2 yaprak nane, 1 adet donuk böğürtlen ekle.</div>
+                    </div>
+                    </div>
+                </details>
+                <details class="drink-card">
+                    <summary class="drink-summary">
+                        <span class="drink-name">Cheesecake Shake</span>
+                        <span class="drink-preview">50 ML SS 50 ML Çilek Püresi 5 ML Limon Suyu 5 ML Su…</span>
+                        <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="drink-body">
+                        <div class="size-grid"><div class="size-chip">
+                            <span class="size-chip-label">Malzemeler</span>
+                            <div class="size-chip-body">50 ML SS<br/>
+                            50 ML Çilek Püresi<br/>
+                            5 ML Limon Suyu<br/>
+                            5 ML Su<br/>
+                            10 ML Vanilya Şurubu<br/>
+                            20 ML Krema Sos<br/>
+                            Yarım Bardak Kremşanti<br/>
+                            Az Rende Tarçın<br/>
+                            Petibör Bisküvi</div>
+                        </div></div>
+                        <div class="recipe-block"><span class="block-label">Hazırlanış</span><ol class="recipe-steps"><li>Shaker'in içine buz, 50 ML SS, 50 ML Çilek, 5 ML Limon Suyu, 5 ML Su eklendikten sonra çalkala ve bardağa doldur.</li><li>Başka bir bardağın içine bardağın yarısı kadar kremşanti sık, 1 yudum su ekle, 10 ml vanilya şurubu ekle, 20 ml krema sos ekle, rende tarçın ekle, kaşık yardımı ile karıştır.</li><li>Bardağa koyduğun ürünün üzerine yavaşça dökerek ekleme yap.</li></ol></div>
+                        <div class="note-box">
+                        <span class="note-label">Servis Notu</span>
+                        <div class="note-text">Süs olarak çubuğa 2 adet marshmallow yerleştir.</div>
+                    </div>
+                    </div>
+                </details>
+                </div>
+            </div>
+        </details>
+    </div>
+
+    <p class="no-results" id="noResults">Aramanızla eşleşen içecek bulunamadı.</p>
+
+    <div class="page-footer"> © 2027 Tüm Hakları Saklıdır.<br/>
+                         Kopyalanması Çoğaltılması Kesinlikle Yasaktır.</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
